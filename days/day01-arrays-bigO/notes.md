@@ -1,0 +1,3 @@
+# Notes — Day 01
+- Big-O recap: O(1), O(log n), O(n), O(n log n), O(n^2)...
+- Two-pointer pattern khi mảng đã có thứ tự.
